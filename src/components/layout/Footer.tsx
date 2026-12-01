@@ -136,6 +136,17 @@ export default function Footer() {
               <li><Link href="/nosotros" className="hover:text-[#FF5E14] transition-colors">Acerca de RufPixel</Link></li>
               <li><Link href="/contacto" className="hover:text-[#FF5E14] transition-colors">Contacto & Ubicación</Link></li>
               <li><Link href="/mi-cuenta" className="hover:text-[#FF5E14] transition-colors">Consultar Pedido</Link></li>
+              <li>
+                <a
+                  href="https://www.leonismo.org/sala-eventos/"
+                  target="_blank"
+                  rel="noopener"
+                  title="Sala de Eventos Cueva Rolando Mundo - Club de Leones de La Chorrera"
+                  className="hover:text-[#FF5E14] transition-colors"
+                >
+                  Aliado: Club de Leones La Chorrera
+                </a>
+              </li>
             </ul>
           </div>
 
