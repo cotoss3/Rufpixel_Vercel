@@ -33,6 +33,20 @@ export const metadata: Metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+        width: 1200,
+        height: 630,
+        alt: 'RufPixel — Artículos Promocionales, Imprenta y Personalización en Panamá',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Artículos Promocionales y Banners en Panamá | RufPixel Imprenta',
+    description: 'Artículos promocionales al por mayor, impresión de banners, roll-up, DTF y bordados en Panamá.',
+    images: ['https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp'],
   },
   other: {
     'geo.region': 'PA-13',

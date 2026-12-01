@@ -16,6 +16,14 @@ export const metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Servicios de Imprenta, DTF, Bordados y Grabado Láser en Panamá — RufPixel',
+      },
+    ],
   },
 };
 

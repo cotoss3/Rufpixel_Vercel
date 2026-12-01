@@ -20,6 +20,14 @@ export const metadata: Metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Imprenta y Artículos Promocionales en La Chorrera y Panamá Oeste — RufPixel',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
@@ -54,43 +62,8 @@ export default function PromocionalesPanamaOestePage() {
     }
   ];
 
-  const localBusinessSchema = {
-    '@context': 'https://schema.org',
-    '@type': ['LocalBusiness', 'AdvertisingAgency'],
-    '@id': 'https://rufpixel.com/promocionales-panama-oeste#localbusiness',
-    name: 'Artículos Promocionales - RUF PIXEL - CASA CREATIVA',
-    alternateName: 'RufPixel — Imprenta, Bordados y Artículos Promocionales en La Chorrera',
-    telephone: '+507 6445-4084',
-    url: 'https://rufpixel.com/promocionales-panama-oeste',
-    priceRange: '$$',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '5.0',
-      reviewCount: '16',
-      bestRating: '5',
-      worstRating: '1',
-    },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: 'Calle Arnoldo Cano, Barrio Colón, entrando por COMASA, Local 1',
-      addressLocality: 'La Chorrera',
-      addressRegion: 'Panamá Oeste',
-      addressCountry: 'PA',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 8.8803,
-      longitude: -79.7833,
-    },
-    areaServed: ['La Chorrera', 'Arraiján', 'Costa Verde', 'Vista Alegre', 'Capira', 'Chame', 'San Carlos', 'Panamá Oeste'],
-  };
-
   return (
     <div className="bg-gray-50 min-h-screen pb-16">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
       <BreadcrumbListSchema items={breadcrumbs} />
       <FAQPageSchema questions={faqs} />
 

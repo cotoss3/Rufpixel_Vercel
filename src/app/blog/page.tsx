@@ -18,6 +18,14 @@ export const metadata: Metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Blog y Guías de Artículos Promocionales e Imprenta en Panamá — RufPixel',
+      },
+    ],
   },
 };
 

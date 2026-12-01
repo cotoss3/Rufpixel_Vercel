@@ -3,7 +3,7 @@ import React from 'react';
 
 export const metadata: Metadata = {
   title: 'Contacto, Ubicación & Horario en Panamá | RufPixel',
-  description: 'Comunícate con RufPixel: Imprenta y casa creativa en La Chorrera y Ciudad de Panamá. Cotizaciones inmediatas por WhatsApp (+507 6445-4084) y atención personalizada.',
+  description: 'Contacta a RufPixel en La Chorrera y Ciudad de Panamá. Cotizaciones rápidas por WhatsApp (+507 6445-4084), pagos Yappy/ACH y envíos a todo el país.',
   keywords: [
     'Contacto RufPixel',
     'Imprenta La Chorrera',
@@ -20,6 +20,14 @@ export const metadata: Metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+        width: 1200,
+        height: 630,
+        alt: 'Contacto y Ubicación de RufPixel en Panamá',
+      },
+    ],
   },
 };
 

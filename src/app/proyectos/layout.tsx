@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import React from 'react';
 
 export const metadata: Metadata = {
-  title: 'Proyectos y Trabajos Realizados en Panamá | RufPixel (@rufpixel)',
-  description: 'Portafolio de proyectos reales entregados por RufPixel en Panamá: Grabados láser en termos, bordados industriales, banners roll-up, sets ejecutivos y merchandising B2B.',
+  title: 'Proyectos y Trabajos Realizados en Panamá | RufPixel',
+  description: 'Portafolio de proyectos entregados por RufPixel en Panamá: grabados láser en termos, bordados, banners roll-up, sets ejecutivos y merchandising B2B.',
   keywords: [
     'Proyectos RufPixel',
     'Portafolio imprenta Panamá',
@@ -21,6 +21,14 @@ export const metadata: Metadata = {
     siteName: 'RufPixel',
     locale: 'es_PA',
     type: 'website',
+    images: [
+      {
+        url: 'https://rufpixel.com/images/trabajos/activacion-de-marca-toldos-y-promocionales-stanley-panama.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Proyectos y Trabajos Realizados en Panamá — RufPixel',
+      },
+    ],
   },
 };
 

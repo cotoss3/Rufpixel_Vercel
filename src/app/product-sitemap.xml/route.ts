@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
 import localProductsDb from '@/lib/products-db.json';
-import catalogData from '@/lib/catalogData.json';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,21 +7,12 @@ export async function GET() {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://rufpixel.com';
   const catalogBaselineDate = '2026-11-11T00:00:00.000Z';
 
-  // Deduplicate products strictly and preserve real modification dates
+  // Deduplicate active canonical products strictly from products-db.json
   const seen = new Set<string>();
   const productEntries: { slug: string; lastmod: string }[] = [];
 
   (localProductsDb as any[]).forEach((p) => {
     const s = (p.slug || p.handle || '').trim();
-    if (s && !seen.has(s.toLowerCase())) {
-      seen.add(s.toLowerCase());
-      const modDate = p.date_modified || p.updated_at || catalogBaselineDate;
-      productEntries.push({ slug: s, lastmod: modDate });
-    }
-  });
-
-  (catalogData as any[]).forEach((p) => {
-    const s = (p.slug || '').trim();
     if (s && !seen.has(s.toLowerCase())) {
       seen.add(s.toLowerCase());
       const modDate = p.date_modified || p.updated_at || catalogBaselineDate;

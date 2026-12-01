@@ -497,6 +497,14 @@ export async function generateMetadata({ params }: { params: { categoria: string
       siteName: 'RufPixel',
       locale: 'es_PA',
       type: 'website',
+      images: [
+        {
+          url: 'https://rufpixel.com/images/services/grabado-laser-termos-vasos-panama.webp',
+          width: 1200,
+          height: 630,
+          alt: `${catName} Personalizados en Panamá — RufPixel`,
+        },
+      ],
     },
     twitter: {
       card: 'summary_large_image',
