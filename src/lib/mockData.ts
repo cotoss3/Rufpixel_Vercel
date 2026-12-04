@@ -2596,6 +2596,15 @@ En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación 
 <li><strong>Tiempo de entrega:</strong> 5 días hábiles para las 300 tarjetas.</li>
 </ul>
 
+<div class="not-prose bg-gray-900 text-white rounded-2xl p-6 sm:p-8 my-8 space-y-4">
+<p class="text-lg sm:text-xl font-extrabold">¿Quieres tarjetas de fidelidad personalizadas con sello para tu negocio?</p>
+<p class="text-sm text-gray-300 leading-relaxed">Cuéntanos tu logo, cuántos servicios dan el premio y cuántas tarjetas necesitas. Te cotizamos las tarjetas y el sello automático en un solo pedido.</p>
+<div class="flex flex-col sm:flex-row gap-3">
+<a href="https://wa.me/50764454084?text=Hola%20RufPixel%2C%20quiero%20cotizar%20tarjetas%20de%20fidelidad%20personalizadas%20con%20sello%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm px-5 py-3 rounded-xl text-center no-underline">Cotizar por WhatsApp</a>
+<a href="/cotizador" class="bg-[#FF5E14] hover:bg-[#E04700] text-white font-bold text-sm px-5 py-3 rounded-xl text-center no-underline">Ir al cotizador de Zona Pixel</a>
+</div>
+</div>
+
 <h2>La tarjeta: cinco sellos y un premio</h2>
 <p>La tarjeta se llama «Tarjeta de fidelidad» y dice sin rodeos lo que el cliente gana: <strong>«¡Por cada 5 servicios, el 6.º es gratis!»</strong>. Tiene cinco círculos numerados del 1 al 5 y, al final, un círculo dorado con un icono de regalo y la palabra GRATIS. Cada vez que el cliente recibe un servicio, el salón estampa un círculo. Cuando los cinco están sellados, el siguiente servicio va por cuenta de la casa.</p>
 <p>El diseño trabaja con tonos crema y dorado, lleva el logo de Jacob en la parte superior y cierra con el lema «Tu estilo, nuestra pasión». La idea es que se vea como una pieza de la marca y no como un cupón genérico que el cliente tira al fondo de la cartera.</p>
@@ -2627,11 +2636,29 @@ En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación 
 </ol>
 <p>Un consejo práctico: deja el sello en recepción, a cargo de una sola persona, para que ningún círculo se estampe sin servicio de por medio.</p>
 
+<h2>Por qué una tarjeta de fidelidad personalizada ayuda a que tus clientes vuelvan</h2>
+<ul>
+<li><strong>Le da al cliente una razón concreta para regresar:</strong> con tres sellos en la tarjeta, es más probable que vuelva a tu salón que probar otro.</li>
+<li><strong>El premio se ve:</strong> los cinco círculos y el círculo dorado de GRATIS le recuerdan al cliente qué le falta para ganar su servicio.</li>
+<li><strong>Tu marca viaja en la cartera:</strong> la tarjeta lleva tu logo y tus datos, y cada vez que el cliente la saca, te recuerda.</li>
+<li><strong>Es simple de operar:</strong> no necesitas apps ni sistemas; tu equipo solo estampa el círculo con el sello.</li>
+<li><strong>Se paga sola con el cliente frecuente:</strong> el premio es un servicio que tú decides cuánto te cuesta ofrecer.</li>
+</ul>
+
 <h2>Tiempo de entrega: 5 días hábiles para 300 tarjetas</h2>
 <p>Un pedido como el de Jacob, de <strong>300 tarjetas de fidelidad</strong>, tiene un plazo de <strong>5 días hábiles</strong> a partir de la aprobación del diseño. Antes de imprimir te mostramos la tarjeta y el sello para que apruebes los textos, los colores y la posición del logo.</p>
 
 <h2>¿Sirve para tu negocio?</h2>
 <p>Llámala tarjeta de cliente frecuente, tarjeta de puntos o tarjeta de sellos: la mecánica funciona en cualquier negocio donde el cliente vuelve con frecuencia: salones de belleza, barberías, spas, centros de uñas, clínicas estéticas, cafeterías o lavados de autos. Lo único que cambia es el premio y cuántos servicios hay que acumular: puede ser el 6.º gratis, como en Jacob, o el que mejor le encaje a tu margen.</p>
+
+<h2>Qué incluye tu pedido de tarjetas de fidelidad con sello</h2>
+<ul>
+<li><strong>Diseño de la tarjeta</strong> con tu logo, tus colores y el mensaje de tu premio.</li>
+<li><strong>Impresión de las tarjetas</strong> (300 en el caso de Jacob).</li>
+<li><strong>Sello automático personalizado</strong> con tu logo, listo para estampar.</li>
+<li><strong>Aprobación previa:</strong> ves el diseño antes de producir.</li>
+<li><strong>Todo en un solo pedido</strong>, con entrega en 5 días hábiles para 300 tarjetas.</li>
+</ul>
 
 <h2>Qué necesitas para pedir la tuya</h2>
 <ul>
@@ -2639,7 +2666,26 @@ En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación 
 <li><strong>La mecánica del premio:</strong> cuántos servicios y qué se regala.</li>
 <li><strong>La cantidad de tarjetas</strong>, por ejemplo 300 como en este caso.</li>
 </ul>
-<p>Con eso armamos tu propuesta. Puedes empezar desde el <a href="/cotizador"><strong>cotizador de Zona Pixel</strong></a> o escribirnos por WhatsApp. Y si también quieres regalos con tu marca para tus clientes, revisa nuestro catálogo de <a href="/articulos-promocionales-panama"><strong>artículos promocionales en Panamá</strong></a> o los <a href="/servicios/flyers-y-folletos"><strong>impresos y tarjetas de presentación</strong></a>.</p>`,
+<p>Con eso armamos tu propuesta. Puedes empezar desde el <a href="/cotizador"><strong>cotizador de Zona Pixel</strong></a> o escribirnos por WhatsApp. Y si también quieres regalos con tu marca para tus clientes, revisa nuestro catálogo de <a href="/articulos-promocionales-panama"><strong>artículos promocionales en Panamá</strong></a> o los <a href="/servicios/flyers-y-folletos"><strong>impresos y tarjetas de presentación</strong></a>.</p>
+
+<h2>Preguntas frecuentes sobre tarjetas de fidelidad con sello</h2>
+<h3>¿Cuánto cuesta mandar a hacer tarjetas de fidelidad con sello?</h3>
+<p>El precio depende de la cantidad de tarjetas y de si incluyes el sello automático con tu logo. Escríbenos con tu cantidad y te enviamos la cotización.</p>
+<h3>¿Cuánto tarda el pedido?</h3>
+<p>Un pedido de 300 tarjetas tiene un plazo de 5 días hábiles a partir de la aprobación del diseño.</p>
+<h3>¿Ustedes diseñan la tarjeta?</h3>
+<p>Sí. Armamos la tarjeta con tu logo, tus colores y el premio que quieras dar, y te la mostramos antes de producir.</p>
+<h3>¿Puedo pedir solo el sello o solo las tarjetas?</h3>
+<p>Sí. Puedes pedir las tarjetas, el sello o ambos. Revisa la página de <a href="/sellos-personalizados-panama"><strong>sellos personalizados en Panamá</strong></a> o cuéntanos qué necesitas por WhatsApp.</p>
+
+<div class="not-prose bg-gray-900 text-white rounded-2xl p-6 sm:p-8 my-8 space-y-4">
+<p class="text-lg sm:text-xl font-extrabold">Pide tus tarjetas de fidelidad y tu sello personalizado</p>
+<p class="text-sm text-gray-300 leading-relaxed">Envíanos tu logo y la cantidad que necesitas. Te respondemos con la propuesta para que tus clientes empiecen a sellar.</p>
+<div class="flex flex-col sm:flex-row gap-3">
+<a href="https://wa.me/50764454084?text=Hola%20RufPixel%2C%20quiero%20cotizar%20tarjetas%20de%20fidelidad%20personalizadas%20con%20sello%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm px-5 py-3 rounded-xl text-center no-underline">Cotizar por WhatsApp</a>
+<a href="/cotizador" class="bg-[#FF5E14] hover:bg-[#E04700] text-white font-bold text-sm px-5 py-3 rounded-xl text-center no-underline">Ir al cotizador de Zona Pixel</a>
+</div>
+</div>`,
     category: 'Casos de Clientes',
     categorySlug: 'corporativo',
     date: '4 de Diciembre, 2026',
