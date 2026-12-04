@@ -11,6 +11,7 @@ export async function GET() {
     { url: `${baseUrl}/articulos-promocionales-panama`, priority: '1.0', changefreq: 'weekly' },
     { url: `${baseUrl}/regalos-corporativos-panama`, priority: '0.9', changefreq: 'weekly' },
     { url: `${baseUrl}/promocionales-panama-oeste`, priority: '0.9', changefreq: 'weekly' },
+    { url: `${baseUrl}/sellos-personalizados-panama`, priority: '0.9', changefreq: 'weekly' },
     { url: `${baseUrl}/tienda`, priority: '0.9', changefreq: 'daily' },
     { url: `${baseUrl}/cotizador`, priority: '0.9', changefreq: 'weekly' },
     { url: `${baseUrl}/tomas-aereas-panama`, priority: '0.9', changefreq: 'weekly' },
