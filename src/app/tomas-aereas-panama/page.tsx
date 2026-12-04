@@ -901,6 +901,28 @@ export default function TomasAereasPanamaPage() {
         </div>
       </section>
 
+      {/* CTA cruzado hacia el catálogo comercial (imprenta y promocionales) */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div className="bg-[#0D0D0D] text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-5 border border-gray-800">
+          <div className="space-y-2 max-w-2xl">
+            <span className="text-[#FF5E14] font-extrabold uppercase tracking-wider text-xs">También somos fábrica directa</span>
+            <h2 className="text-xl sm:text-2xl font-extrabold font-outfit">
+              ¿Tu proyecto necesita imprenta o regalos con tu marca?
+            </h2>
+            <p className="text-sm text-gray-300 leading-relaxed">
+              Producimos en taller propio banners, Roll-Up y gráfica de gran formato, además de <Link href="/articulos-promocionales-panama" className="text-[#FF5E14] font-bold underline">artículos promocionales en Panamá</Link> con tu logo desde 50 unidades.
+            </p>
+          </div>
+          <Link
+            href="/articulos-promocionales-panama"
+            className="shrink-0 bg-[#FF5E14] hover:bg-[#E04700] text-white px-6 py-3.5 rounded-xl text-sm font-extrabold transition-all flex items-center space-x-2"
+          >
+            <span>Ver catálogo de promocionales</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+      </section>
+
     </div>
   );
 }

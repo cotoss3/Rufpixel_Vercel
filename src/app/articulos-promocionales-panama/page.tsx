@@ -274,6 +274,10 @@ export default function ArticulosPromocionalesPanamaPage() {
                 Artículos Promocionales en Panamá: Catálogo al por Mayor con tu Logo
               </h1>
 
+              <p className="text-white text-sm sm:text-base leading-relaxed max-w-3xl font-semibold">
+                Somos fábrica directa de artículos promocionales en Panamá: cada artículo promocional de este catálogo lo grabamos, imprimimos o bordamos con tu logo en nuestro propio taller de La Chorrera, sin intermediarios ni revendedores.
+              </p>
+
               <p className="text-gray-300 text-sm sm:text-base leading-relaxed max-w-3xl">
                 Cotiza en línea <strong>artículos promocionales personalizados en Panamá</strong> con precios transparentes por escala desde 50 unidades. Producimos en taller propio con <strong>Grabado Láser en metal y bambú, Transfer UV DTF con relieve 3D, Impresión DTF Textil y Bordado Computarizado</strong>, despachando desde La Chorrera hacia Ciudad de Panamá y todas las provincias.
               </p>
@@ -694,7 +698,73 @@ export default function ArticulosPromocionalesPanamaPage() {
           </div>
         </section>
 
-        {/* SECCIÓN 5: PREGUNTAS FRECUENTES */}
+        {/* SECCIÓN 5: POR QUÉ ELEGIR RUFPIXEL FRENTE A OTRAS IMPRENTAS Y REVENDEDORES */}
+        <section className="bg-white rounded-3xl border border-gray-200 p-6 sm:p-10 shadow-sm space-y-6">
+          <div className="space-y-2">
+            <span className="text-xs uppercase font-extrabold tracking-widest text-[#FF5E14]">
+              Fábrica directa vs. revendedores
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 font-outfit">
+              Por qué elegir RufPixel frente a otras imprentas y proveedores de promocionales en Panamá
+            </h2>
+            <p className="text-gray-600 text-sm sm:text-base max-w-3xl">
+              Al comparar proveedores, mira quién produce realmente tu pedido. Esto es lo que cambia cuando compras directo a la fábrica:
+            </p>
+          </div>
+
+          <div className="overflow-x-auto">
+            <table className="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#0D0D0D] text-white">
+                  <th className="p-4 rounded-tl-2xl font-extrabold">Criterio</th>
+                  <th className="p-4 font-extrabold text-[#FF5E14]">RufPixel (fábrica directa)</th>
+                  <th className="p-4 rounded-tr-2xl font-extrabold">Imprenta o revendedor típico</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-200 text-gray-700">
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Producción</td>
+                  <td className="p-4">Taller propio en La Chorrera: láser, UV DTF, DTF textil y bordado</td>
+                  <td className="p-4">Frecuentemente subcontratada a terceros</td>
+                </tr>
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Precios</td>
+                  <td className="p-4">Publicados por escala de 50, 100 y 250 unidades</td>
+                  <td className="p-4">Sujetos a cotización por correo</td>
+                </tr>
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Cotización formal</td>
+                  <td className="p-4">PDF en 1 clic desde la ficha del producto</td>
+                  <td className="p-4">Según disponibilidad del vendedor</td>
+                </tr>
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Control de calidad</td>
+                  <td className="p-4">Boceto digital aprobado por ti antes de producir y reposición por defecto de fabricación</td>
+                  <td className="p-4">Varía según el proveedor</td>
+                </tr>
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Gran formato para ferias</td>
+                  <td className="p-4">Roll-Up, banners, banderolas y manteles en el mismo pedido</td>
+                  <td className="p-4">Normalmente solo un tipo de producto</td>
+                </tr>
+                <tr className="hover:bg-gray-50">
+                  <td className="p-4 font-bold text-gray-900">Pagos y factura</td>
+                  <td className="p-4">Yappy Comercial, ACH y factura con RUC</td>
+                  <td className="p-4">Varía según el proveedor</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p className="text-sm text-gray-600">
+            ¿Quieres entender la diferencia a fondo? Lee la guía{' '}
+            <Link href="/blog/fabrica-de-articulos-promocionales-vs-revendedores-panama" className="text-[#FF5E14] font-bold underline">
+              fábrica de artículos promocionales vs. revendedores en Panamá
+            </Link>.
+          </p>
+        </section>
+
+        {/* SECCIÓN 6: PREGUNTAS FRECUENTES */}
         <section className="bg-white rounded-3xl border border-gray-200 p-6 sm:p-10 shadow-sm space-y-6">
           <div className="flex items-center space-x-2 text-[#FF5E14]">
             <HelpCircle className="w-6 h-6" />

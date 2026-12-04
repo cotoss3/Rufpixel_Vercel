@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { Phone, Mail, MapPin, Send, Clock, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 export default function ContactoPage() {
@@ -161,6 +162,23 @@ export default function ContactoPage() {
             </form>
           )}
         </div>
+      </div>
+
+      {/* CTA hacia el catálogo de promocionales */}
+      <div className="bg-[#0D0D0D] text-white p-6 sm:p-8 rounded-3xl border border-gray-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <p className="text-sm text-gray-300 leading-relaxed max-w-2xl">
+          <strong className="text-white">¿Buscas regalos o merchandising con tu logo?</strong> Mira precios por escala en nuestro catálogo de{' '}
+          <Link href="/articulos-promocionales-panama" className="text-[#FF5E14] font-bold underline">
+            artículos promocionales en Panamá
+          </Link>{' '}
+          y cotiza desde 50 unidades.
+        </p>
+        <Link
+          href="/articulos-promocionales-panama"
+          className="shrink-0 bg-[#FF5E14] hover:bg-[#E04700] text-white px-5 py-3 rounded-xl text-xs font-extrabold transition-all"
+        >
+          Ver catálogo
+        </Link>
       </div>
 
       {/* Google Maps Embed Section */}

@@ -9,9 +9,22 @@ import { ProductSchema } from '@/components/seo/SchemaOrg';
  * Generador matemático de títulos SEO (Regla 1: 50 a 60 caracteres exactos)
  * Fórmula: [Keyword Principal]: [Ángulo Concreto / Precios] | RufPixel
  */
-function buildSeoTitle(name: string): string {
+function buildSeoTitle(name: string, unitPrice: number = 0): string {
   const brand = ' | RufPixel'; // 11 chars
   const availableLength = 59 - brand.length; // 48 chars max for body
+
+  // Gancho de CTR: precio unitario visible en el título (pack de 50 uds) cuando cabe en 50-60 caracteres
+  if (unitPrice > 0) {
+    const price = `$${unitPrice.toFixed(2)}/ud`;
+    const priceOptions = [
+      `${name}: Desde ${price} en Panamá${brand}`,
+      `${name}: Desde ${price}${brand}`,
+      `${name}: ${price}${brand}`,
+      `${name} ${price}${brand}`,
+    ];
+    const withPrice = priceOptions.find((t) => t.length >= 50 && t.length <= 60);
+    if (withPrice) return withPrice;
+  }
 
   // Base options based on length
   const option1 = `${name}: Precios al Mayor${brand}`;
@@ -78,8 +91,8 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     };
   }
 
-  const seoTitle = buildSeoTitle(product.name);
   const unitPrice = product.pricePacks?.pack50?.unit || (product.price > 0 ? product.price / 50 : 0);
+  const seoTitle = buildSeoTitle(product.name, unitPrice);
   const seoDescription = buildSeoDescription(product.name, unitPrice, product.techniques || []);
   const canonicalUrl = `https://rufpixel.com/productos/${product.slug}`;
 
