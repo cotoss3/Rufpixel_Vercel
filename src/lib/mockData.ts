@@ -2580,6 +2580,73 @@ En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación 
     readTime: '8 min de lectura',
     image: '/images/services/papeleria-corporativa-libretas-panama.webp',
     tags: ['Pre-prensa', 'CMYK', 'Vectores', 'Zona Pixel']
+  },
+  {
+    id: 'post-fidelizacion-jacob',
+    slug: 'tarjeta-de-fidelizacion-con-sello-para-salones-jacob-hair-salon-spa-panama',
+    title: 'Tarjeta de fidelización con sello para salones: caso Jacob Hair Salon & Spa',
+    excerpt: 'Caso real en Paitilla: 300 tarjetas de fidelización con sello personalizado para Jacob Hair Salon & Spa, con plazo de entrega de 5 días hábiles.',
+    content: `<p>Un salón de belleza o una barbería vive de los clientes que regresan. Por eso <strong>Jacob Hair Salon &amp; Spa</strong>, en Paitilla (Ciudad de Panamá), nos pidió una forma sencilla de premiar esa fidelidad sin apps ni sistemas complicados: una <strong>tarjeta de fidelización con sello</strong>. Este es el trabajo completo: la tarjeta, el sello y el tiempo de entrega.</p>
+
+<h2>El pedido en resumen</h2>
+<ul>
+<li><strong>Cliente:</strong> Jacob Hair Salon &amp; Spa, Paitilla, Ciudad de Panamá.</li>
+<li><strong>Producto:</strong> 300 tarjetas de fidelización impresas y un sello automático con el logo del salón.</li>
+<li><strong>Mecánica:</strong> por cada 5 servicios, el 6.º es gratis.</li>
+<li><strong>Tiempo de entrega:</strong> 5 días hábiles para las 300 tarjetas.</li>
+</ul>
+
+<h2>La tarjeta: cinco sellos y un premio</h2>
+<p>La tarjeta se llama «Tarjeta de fidelidad» y dice sin rodeos lo que el cliente gana: <strong>«¡Por cada 5 servicios, el 6.º es gratis!»</strong>. Tiene cinco círculos numerados del 1 al 5 y, al final, un círculo dorado con un icono de regalo y la palabra GRATIS. Cada vez que el cliente recibe un servicio, el salón estampa un círculo. Cuando los cinco están sellados, el siguiente servicio va por cuenta de la casa.</p>
+<p>El diseño trabaja con tonos crema y dorado, lleva el logo de Jacob en la parte superior y cierra con el lema «Tu estilo, nuestra pasión». La idea es que se vea como una pieza de la marca y no como un cupón genérico que el cliente tira al fondo de la cartera.</p>
+<figure>
+<img src="/images/blog/pliego-tarjetas-fidelizacion-jacob-hair-salon-paitilla.jpg" alt="Pliego impreso con tarjetas de fidelización con sello para Jacob Hair Salon &amp; Spa en Panamá" width="650" height="1040" loading="lazy" class="rounded-2xl mx-auto max-w-md w-full" />
+<figcaption>Pliego impreso con las tarjetas de fidelización de Jacob Hair Salon &amp; Spa, listo para cortar.</figcaption>
+</figure>
+
+<h2>El sello: la marca del salón en cada visita</h2>
+<p>Para marcar la tarjeta usamos un sello automático <strong>Shiny Printer R-512</strong>, de entintado propio: se presiona y queda estampado, sin almohadilla aparte. Le diseñamos el logo de Jacob —el monograma con perfil de mujer y el nombre <strong>JACOB HAIR SALON &amp; SPA</strong> dentro de un círculo— en vectores, para que las líneas finas salgan nítidas aunque el sello sea pequeño.</p>
+<p>Un sello con el logo del salón es más difícil de imitar que una marca hecha a mano con bolígrafo y refuerza la marca en cada visita. Si tienes un logo y no sabes en qué formato enviarlo, revisa nuestra guía para <a href="/blog/como-preparar-tus-archivos-para-impresion-sin-errores"><strong>preparar el logo para impresión</strong></a>.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+<figure>
+<img src="/images/blog/logo-jacob-hair-salon-spa-vectorizado-para-sello.jpg" alt="Diseño del logo de Jacob Hair Salon &amp; Spa vectorizado para sello automático en Panamá" width="598" height="598" loading="lazy" class="rounded-2xl w-full" />
+<figcaption>Diseño del sello: logo de Jacob Hair Salon &amp; Spa preparado en vectores.</figcaption>
+</figure>
+<figure>
+<img src="/images/blog/sello-automatico-shiny-r512-jacob-hair-salon.jpg" alt="Sello automático Shiny Printer R-512 para tarjetas de fidelización en Panamá" width="371" height="434" loading="lazy" class="rounded-2xl w-full" />
+<figcaption>Sello automático Shiny Printer R-512.</figcaption>
+</figure>
+</div>
+
+<h2>Cómo funciona en el día a día</h2>
+<ol>
+<li>El cliente recibe su tarjeta en el salón.</li>
+<li>En cada servicio, el equipo estampa un círculo con el sello.</li>
+<li>Con los cinco círculos sellados, el siguiente servicio es gratis (el círculo dorado de GRATIS).</li>
+<li>Al canjear el premio, el cliente empieza una tarjeta nueva.</li>
+</ol>
+<p>Un consejo práctico: deja el sello en recepción, a cargo de una sola persona, para que ningún círculo se estampe sin servicio de por medio.</p>
+
+<h2>Tiempo de entrega: 5 días hábiles para 300 tarjetas</h2>
+<p>Un pedido como el de Jacob, de <strong>300 tarjetas de fidelización</strong>, tiene un plazo de <strong>5 días hábiles</strong> a partir de la aprobación del diseño. Antes de imprimir te mostramos la tarjeta y el sello para que apruebes los textos, los colores y la posición del logo.</p>
+
+<h2>¿Sirve para tu negocio?</h2>
+<p>Esta mecánica funciona en cualquier negocio donde el cliente vuelve con frecuencia: salones de belleza, barberías, spas, centros de uñas, clínicas estéticas, cafeterías o lavados de autos. Lo único que cambia es el premio y cuántos servicios hay que acumular: puede ser el 6.º gratis, como en Jacob, o el que mejor le encaje a tu margen.</p>
+
+<h2>Qué necesitas para pedir la tuya</h2>
+<ul>
+<li><strong>Tu logo</strong>, de preferencia en vectores (AI, EPS o PDF).</li>
+<li><strong>La mecánica del premio:</strong> cuántos servicios y qué se regala.</li>
+<li><strong>La cantidad de tarjetas</strong>, por ejemplo 300 como en este caso.</li>
+</ul>
+<p>Con eso armamos tu propuesta. Puedes empezar desde el <a href="/cotizador"><strong>cotizador de Zona Pixel</strong></a> o escribirnos por WhatsApp. Y si también quieres regalos con tu marca para tus clientes, revisa nuestro catálogo de <a href="/articulos-promocionales-panama"><strong>artículos promocionales en Panamá</strong></a> o los <a href="/servicios/flyers-y-folletos"><strong>impresos y tarjetas de presentación</strong></a>.</p>`,
+    category: 'Casos de Clientes',
+    categorySlug: 'corporativo',
+    date: '4 de Diciembre, 2026',
+    author: 'Equipo RufPixel',
+    readTime: '4 min de lectura',
+    image: '/images/blog/tarjeta-fidelizacion-sello-jacob-hair-salon-panama.jpg',
+    tags: ['Tarjetas de fidelización', 'Sellos', 'Salones y barberías', 'Caso de cliente']
   }
 ];
 
