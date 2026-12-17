@@ -43,7 +43,7 @@ const BLOG_SEO_TITLES: Record<string, string> = {
   'rollup-vs-banner-arana-cual-elegir-para-tu-evento': 'Roll-Up vs Banner Araña para Eventos Panamá | RufPixel', // 54
   'vinil-adhesivo-microperforado-o-esmerilado-vidrieras-panama': 'Vinil Adhesivo, Microperforado y Esmerilado | RufPixel', // 54
   'tarjeta-de-fidelizacion-con-sello-para-salones-jacob-hair-salon-spa-panama': 'Tarjeta de Fidelidad con Sello para Salones | RufPixel', // 54
-  'fabrica-de-articulos-promocionales-vs-revendedores-panama': 'Fábrica de Artículos Promocionales en Panamá: Ahorra 30% | RufPixel',
+  'fabrica-de-articulos-promocionales-vs-revendedores-panama': 'Fábrica vs. Revendedores en Panamá: Ahorra 30% | RufPixel',
 };
 
 function buildBlogTitle(title: string, slug?: string): string {

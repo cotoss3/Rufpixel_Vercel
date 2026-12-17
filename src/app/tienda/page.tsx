@@ -5,14 +5,14 @@ import ShopClientGrid from '@/components/shop/ShopClientGrid';
 import { BreadcrumbListSchema, ProductListSchema } from '@/components/seo/SchemaOrg';
 
 export const metadata = {
-  title: 'Artículos Promocionales e Imprenta en Panamá | RufPixel', // 55 chars (Regla 1: 50-60)
-  description: 'Catálogo de artículos promocionales en Panamá: termos, libretas, gorras y DTF por mayor desde 50 uds. Taller en La Chorrera y envíos. ¡Cotiza al WhatsApp!', // 154 chars (Regla 2: 120-155)
+  title: 'Catálogo Mayorista 50/100/250 Uds en Panamá | RufPixel',
+  description: 'Compra al por mayor en Panamá desde $0.45/ud: termos, libretas, bolígrafos y gorras con logo. Entrega en 5-7 días y cotizador PDF. ¡Cotiza por WhatsApp!',
   alternates: {
     canonical: 'https://rufpixel.com/tienda',
   },
   openGraph: {
-    title: 'Artículos Promocionales e Imprenta en Panamá | RufPixel',
-    description: 'Catálogo de artículos promocionales en Panamá: termos, libretas, gorras y DTF por mayor desde 50 uds. Taller en La Chorrera y envíos. ¡Cotiza al WhatsApp!',
+    title: 'Catálogo Mayorista 50/100/250 Uds en Panamá | RufPixel',
+    description: 'Compra al por mayor en Panamá desde $0.45/ud: termos, libretas, bolígrafos y gorras con logo. Entrega en 5-7 días y cotizador PDF. ¡Cotiza por WhatsApp!',
     url: 'https://rufpixel.com/tienda',
     siteName: 'RufPixel',
     locale: 'es_PA',

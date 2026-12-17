@@ -1,17 +1,18 @@
 import React from 'react';
 import Link from 'next/link';
 import { MOCK_SERVICES } from '@/lib/mockData';
-import { CreditCard, Maximize2, FileText, Tag, Gift, CheckCircle2, ArrowRight, Sparkles, Printer, Shirt, Video } from 'lucide-react';
+import { CreditCard, Maximize2, FileText, Tag, Gift, CheckCircle2, ArrowRight, Sparkles, Printer, Shirt, Video, HelpCircle } from 'lucide-react';
+import { BreadcrumbListSchema, FAQPageSchema } from '@/components/seo/SchemaOrg';
 
 export const metadata = {
-  title: 'Imprenta en Panamá al Por Mayor y Detal | RufPixel',
-  description: 'Bordados en Panamá, impresión DTF textil, stickers UV DTF, grabado láser de termos y banners roll-up. Cotiza al detal o lotes mayoristas con envíos.',
+  title: 'Impresión DTF, Bordados y Láser en Panamá | RufPixel',
+  description: 'Impresión DTF textil desde 1 pliego, bordados computarizados, grabado láser de termos y banners roll-up en Panamá. Atención en La Chorrera y envíos.',
   alternates: {
     canonical: 'https://rufpixel.com/servicios',
   },
   openGraph: {
-    title: 'Imprenta en Panamá al Por Mayor y Detal | RufPixel',
-    description: 'Bordados en Panamá, impresión DTF textil, stickers UV DTF, grabado láser de termos y banners roll-up. Cotiza al detal o lotes mayoristas con envíos.',
+    title: 'Impresión DTF, Bordados y Láser en Panamá | RufPixel',
+    description: 'Impresión DTF textil desde 1 pliego, bordados computarizados, grabado láser de termos y banners roll-up en Panamá. Atención en La Chorrera y envíos.',
     url: 'https://rufpixel.com/servicios',
     siteName: 'RufPixel',
     locale: 'es_PA',
@@ -40,8 +41,30 @@ export default function ServiciosPage() {
     Video: <Video className="w-8 h-8 text-[#FF5E14]" />,
   };
 
+  const breadcrumbs = [
+    { name: 'Inicio', url: 'https://rufpixel.com' },
+    { name: 'Servicios de Impresión y Personalización', url: 'https://rufpixel.com/servicios' },
+  ];
+
+  const serviceFaqs = [
+    {
+      question: '¿Puedo imprimir DTF textil o hacer bordados desde 1 sola unidad en Panamá?',
+      answer: 'Sí. En nuestra modalidad al detal (Zona Pixel) imprimimos DTF textil desde 1 pliego, realizamos bordados computarizados y grabado láser en termos desde 1 pieza, sin pedidos mínimos obligatorios.'
+    },
+    {
+      question: '¿Cuál es el tiempo de entrega para servicios de imprenta y lotes al por mayor?',
+      answer: 'Los trabajos unitarios en Zona Pixel suelen estar listos en 24 a 48 horas tras aprobar diseño, mientras que la producción en masa de artículos promocionales toma de 5 a 7 días hábiles.'
+    },
+    {
+      question: '¿Dónde están ubicados y hacen envíos a Ciudad de Panamá e interior?',
+      answer: 'Nuestro taller está en Calle Arnoldo Cano, Barrio Colón (COMASA), La Chorrera. Realizamos envíos diarios a Ciudad de Panamá, Panamá Oeste y todas las provincias.'
+    }
+  ];
+
   return (
     <div className="py-12 space-y-12">
+      <BreadcrumbListSchema items={breadcrumbs} />
+      <FAQPageSchema questions={serviceFaqs} />
       {/* Header Banner */}
       <section className="bg-[#0D0D0D] text-white py-16 border-b border-gray-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
@@ -230,6 +253,26 @@ export default function ServiciosPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQs de Servicios */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
+        <div className="bg-white border border-gray-200 rounded-3xl p-6 sm:p-10 space-y-6 shadow-sm">
+          <div className="flex items-center space-x-2 text-[#FF5E14]">
+            <HelpCircle className="w-5 h-5" />
+            <h2 className="text-xl sm:text-2xl font-extrabold text-gray-900 font-outfit">
+              Preguntas Frecuentes sobre Servicios de Impresión en Panamá
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            {serviceFaqs.map((faq, idx) => (
+              <div key={idx} className="bg-gray-50 border border-gray-200 rounded-2xl p-5 space-y-2">
+                <h3 className="font-bold text-sm text-gray-900 font-outfit">{faq.question}</h3>
+                <p className="text-xs text-gray-600 leading-relaxed">{faq.answer}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

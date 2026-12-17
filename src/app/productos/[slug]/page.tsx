@@ -63,20 +63,20 @@ function buildSeoDescription(name: string, unitPrice: number, techniques: string
   const techStr = techniques && techniques.length > 0 ? techniques[0] : 'personalizado';
 
   // Construct target message
-  let desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Impresión en ${techStr}. Plazos según volumen y técnica. ¡Cotiza por WhatsApp!`;
+  let desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Impresión en ${techStr}. Entrega en 5-7 días hábiles. ¡Cotiza por WhatsApp!`;
 
   if (desc.length > 155) {
-    desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Plazos según volumen y técnica. ¡Cotiza por WhatsApp!`;
+    desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Entrega en 5-7 días hábiles en Panamá. ¡Cotiza por WhatsApp!`;
   }
 
   if (desc.length > 155) {
-    const maxNameLen = 155 - `Compra  desde ${priceStr} por mayor en Panamá. ¡Cotiza por WhatsApp!`.length;
-    desc = `Compra ${name.slice(0, maxNameLen)} desde ${priceStr} por mayor en Panamá. ¡Cotiza por WhatsApp!`;
+    const maxNameLen = 155 - `Compra  desde ${priceStr} por mayor en Panamá. Entrega 5-7 días. ¡Cotiza!`.length;
+    desc = `Compra ${name.slice(0, maxNameLen)} desde ${priceStr} por mayor en Panamá. Entrega 5-7 días. ¡Cotiza!`;
   }
 
   // If too short (< 120)
   if (desc.length < 120) {
-    desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Plazos según volumen y técnica en taller. ¡Cotiza por WhatsApp ahora!`;
+    desc = `Compra ${name} desde ${priceStr} en paquetes de 50 a 250 uds. Entrega en 5-7 días tras aprobar diseño. ¡Cotiza por WhatsApp!`;
   }
 
   return desc.slice(0, 155);

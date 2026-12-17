@@ -10,14 +10,14 @@ import { BreadcrumbListSchema, FAQPageSchema, ProductListSchema } from '@/compon
 import productsDb from '@/lib/products-db.json';
 
 export const metadata: Metadata = {
-  title: 'Artículos Promocionales en Panamá al por Mayor | RufPixel',
-  description: 'Catálogo de 166 artículos promocionales en Panamá desde 50 unidades. Tazas, termos, bolígrafos, agendas y bolsas con logo. Pagos por Yappy y ACH.',
+  title: 'Artículos Promocionales Panamá | Desde $0.45 + Logo',
+  description: 'Catálogo de 162 artículos promocionales en Panamá desde 50 uds. Entrega 5-7 días, prueba digital gratis y precios al por mayor. ¡Cotiza en PDF o WhatsApp!',
   alternates: {
     canonical: 'https://rufpixel.com/articulos-promocionales-panama',
   },
   openGraph: {
-    title: 'Artículos Promocionales en Panamá al por Mayor | RufPixel',
-    description: 'Catálogo de 166 artículos promocionales en Panamá desde 50 unidades. Tazas, termos, bolígrafos, agendas y bolsas con logo. Pagos por Yappy y ACH.',
+    title: 'Artículos Promocionales Panamá | Desde $0.45 + Logo',
+    description: 'Catálogo de 162 artículos promocionales en Panamá desde 50 uds. Entrega 5-7 días, prueba digital gratis y precios al por mayor. ¡Cotiza en PDF o WhatsApp!',
     url: 'https://rufpixel.com/articulos-promocionales-panama',
     siteName: 'RufPixel',
     locale: 'es_PA',
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Artículos Promocionales en Panamá al por Mayor | RufPixel',
-    description: 'Catálogo de 166 artículos promocionales en Panamá desde 50 unidades. Tazas, termos, bolígrafos, agendas y bolsas con logo. Pagos por Yappy y ACH.',
+    title: 'Artículos Promocionales Panamá | Desde $0.45 + Logo',
+    description: 'Catálogo de 162 artículos promocionales en Panamá desde 50 uds. Entrega 5-7 días, prueba digital gratis y precios al por mayor. ¡Cotiza en PDF o WhatsApp!',
   },
 };
 

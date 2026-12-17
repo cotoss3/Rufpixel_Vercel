@@ -210,7 +210,7 @@ Si este mes te asignaron cotizar 100 termos grabados, 500 bolígrafos para una f
 </p>
 
 <p class="text-gray-600 leading-relaxed">
-En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación y stock propio de más de 160 referencias de artículos promocionales</strong> con un <strong>taller industrial in-house en Panamá</strong> equipado con grabado láser de fibra y CO2, bordadoras computarizadas, impresoras UV DTF 3D, DTF textil y plotters de gran formato. A continuación, desglosamos cómo funciona la cadena de suministro publicitaria en el país, qué técnicas convienen según cada material y cómo una empresa puede retener cientos de dólares en su presupuesto anual gestionando sus pedidos directo con el fabricante.
+En RufPixel operamos bajo un modelo directo: combinamos la <strong>importación y stock propio de más de 160 referencias de <a href="/articulos-promocionales-panama" class="text-[#FF5E14] underline font-bold">artículos promocionales en Panamá</a></strong> con un <strong>taller industrial in-house en Panamá</strong> equipado con grabado láser de fibra y CO2, bordadoras computarizadas, impresoras UV DTF 3D, DTF textil y plotters de gran formato. A continuación, desglosamos cómo funciona la cadena de suministro publicitaria en el país, qué técnicas convienen según cada material y cómo una empresa puede retener cientos de dólares en su presupuesto anual gestionando sus pedidos directo con el fabricante.
 </p>
 
 <div class="my-6 p-5 rounded-2xl bg-gradient-to-r from-orange-50 to-amber-50 border-l-4 border-[#FF5E14] shadow-sm">

@@ -21,8 +21,8 @@ interface CategorySeoConfig {
 
 const CATEGORY_SEO_MAP: Record<string, CategorySeoConfig> = {
   'tazas-botellas-y-termos': {
-    metaTitle: 'Tazas, Botellas y Termos Personalizados Panamá | RufPixel',
-    metaDesc: 'Tazas personalizadas, vasos térmicos y termos al por mayor en Panamá desde 50 uds. Grabado láser y UV DTF. Pagos por Yappy y ACH. ¡Cotiza ahora!',
+    metaTitle: 'Termos y Tazas Personalizadas Panamá | Desde $1.95',
+    metaDesc: 'Termos de acero con grabado láser y tazas personalizadas al por mayor en Panamá desde 50 uds. Entrega 5-7 días y prueba digital gratis. ¡Cotiza ya!',
     h1: 'Tazas, Vasos Térmicos y Termos Personalizados en Panamá',
     subtitle: 'Catálogo mayorista de tazas de cerámica, botellas deportivas y vasos térmicos de acero inoxidable desde 50 unidades con grabado láser o UV DTF.',
     takeaways: [
@@ -62,8 +62,8 @@ const CATEGORY_SEO_MAP: Record<string, CategorySeoConfig> = {
     ]
   },
   'boligrafos-y-plumas': {
-    metaTitle: 'Bolígrafos y Plumas Personalizadas en Panamá | RufPixel',
-    metaDesc: 'Bolígrafos personalizados y plumas de lujo grabadas en metal en Panamá desde 50 unidades. Precios por escala, Yappy y ACH. ¡Cotiza por WhatsApp!',
+    metaTitle: 'Bolígrafos y Plumas con Logo en Panamá | Desde $0.45/ud',
+    metaDesc: 'Bolígrafos promocionales y plumas metálicas grabadas a láser en Panamá desde 50 uds. Entrega 5-7 días hábiles y cotización PDF al instante. ¡Pide ya!',
     h1: 'Bolígrafos Personalizados y Plumas con Logo en Panamá',
     subtitle: 'Desde bolígrafos promocionales para ferias masivas hasta plumas ejecutivas metálicas grabadas a láser en paquetes de 50, 100 y 250 unidades.',
     takeaways: [
@@ -103,8 +103,8 @@ const CATEGORY_SEO_MAP: Record<string, CategorySeoConfig> = {
     ]
   },
   'textiles-y-ropa': {
-    metaTitle: 'Suéteres Personalizados y Camisas en Panamá | RufPixel',
-    metaDesc: 'Suéteres personalizados, camisas tipo Columbia bordadas y ropa corporativa al por mayor en Panamá desde 50 uds. DTF y bordado. Pagos Yappy y ACH.',
+    metaTitle: 'Suéteres Personalizados, Polos y DTF Panamá | RufPixel',
+    metaDesc: 'Suéteres para sublimar, polos bordados y camisas Columbia al por mayor en Panamá desde 50 uds (o desde 1 pieza en Zona Pixel). Entrega en 5-7 días.',
     h1: 'Suéteres Personalizados, Polos y Camisas Corporativas en Panamá',
     subtitle: 'Dotación textil empresarial, suéteres en algodón y dry-fit, abrigos y camisas estilo Columbia con bordado computarizado o impresión DTF textil.',
     takeaways: [
